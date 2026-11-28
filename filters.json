@@ -1,0 +1,50 @@
+{
+  "queries": [
+    "python",
+    "telegram bot",
+    "python script",
+    "automation",
+    "web scraping",
+    "csv",
+    "excel automation",
+    "data processing"
+  ],
+  "skills": [
+    "python",
+    "scripting",
+    "telegram",
+    "automation",
+    "web scraping",
+    "data processing",
+    "excel",
+    "google sheets",
+    "api",
+    "bot"
+  ],
+  "exclude_words": [
+    "captcha",
+    "bypass",
+    "betting",
+    "casino",
+    "gambling",
+    "crack",
+    "cracked",
+    "followers",
+    "fake reviews",
+    "bot traffic",
+    "auto-booking",
+    "nsfw",
+    "adult",
+    "tutoring",
+    "tutor",
+    "homework",
+    "assignment"
+  ],
+  "languages": [
+    "en"
+  ],
+  "max_bids": 25,
+  "min_fixed_usd": 30,
+  "min_hourly_usd": 8,
+  "max_age_minutes": 180
+}
